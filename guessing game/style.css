@@ -1,0 +1,15 @@
+body {
+    color: rgb(0, 65, 161);
+    background-color: #ffffe4;
+    font-family: Georgia, "Times New Roman",
+          Times, serif; 
+    position: absolute;
+    top: 15em;
+    left: 35em;
+    text-align: center;
+}
+img {
+    position: absolute;
+    top: 10em;
+    left: 3em; 
+}
